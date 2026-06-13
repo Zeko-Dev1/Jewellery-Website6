@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUMIÈRE — Handcrafted luxury jewelry. Shop rings, necklaces, bracelets and earrings. Free shipping to Albania, North Macedonia and Kosovo." />
+  <meta property="og:title"       content="LUMIÈRE — Handcrafted Luxury Jewelry" />
+  <meta property="og:description" content="Discover our curated collection of handcrafted fine jewelry. Order exclusively through Instagram." />
+  <meta property="og:image"       content="https://lumiere-jewelry.com/og-image.jpg" />
+
+  <title>LUMIÈRE — Handcrafted Luxury Jewelry</title>
+
+  <!-- Inline SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%23C9A84C' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C9A84C'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts — only external resource -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════════
+       PRELOADER
+  ════════════════════════════════════════════════════════════ -->
+  <div id="preloader" role="status" aria-label="Loading LUMIÈRE">
+    <span class="preloader-logo">LUMIÈRE</span>
+    <div class="preloader-line" aria-hidden="true"></div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       MOBILE MENU OVERLAY
+  ════════════════════════════════════════════════════════════ -->
+  <nav class="mobile-menu" id="mobileMenu"
+       aria-label="Mobile navigation"
+       aria-hidden="true">
+    <a href="#hero"       class="mobile-nav-link">Home</a>
+    <a href="#collection" class="mobile-nav-link">Collection</a>
+    <a href="#about"      class="mobile-nav-link">About</a>
+    <a href="#order"      class="mobile-nav-link">Order</a>
+    <div class="mobile-lang">
+      <button class="lang-btn active" data-lang="al">🇦🇱 AL</button>
+      <button class="lang-btn"        data-lang="mk">🇲🇰 MK</button>
+      <button class="lang-btn"        data-lang="xk">🇽🇰 XK</button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════════
+       STICKY NAVIGATION
+  ════════════════════════════════════════════════════════════ -->
+  <header>
+    <nav id="navbar" aria-label="Main navigation">
+
+      <a href="#hero" class="nav-logo" aria-label="LUMIÈRE — home">LUMIÈRE</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <!-- Instagram icon -->
+        <a href="#" class="nav-insta" aria-label="Follow us on Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+
+        <!-- Language switcher -->
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="al">🇦🇱 AL</button>
+          <span class="lang-sep" aria-hidden="true">·</span>
+          <button class="lang-btn" data-lang="mk">🇲🇰 MK</button>
+          <span class="lang-sep" aria-hidden="true">·</span>
+          <button class="lang-btn" data-lang="xk">🇽🇰 XK</button>
+        </div>
+
+        <!-- Hamburger (mobile only) -->
+        <button class="hamburger" id="hamburger"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ════════════════════════════════════════════════════════════
+       MAIN CONTENT
+  ════════════════════════════════════════════════════════════ -->
+  <main>
+
+    <!-- ── 1. HERO ─────────────────────────────────────────────── -->
+    <section id="hero" aria-label="Welcome to LUMIÈRE">
+
+      <div class="hero-ring" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">New Collection 2025</p>
+
+        <h1 class="hero-title">
+          Crafted<br />for <em>Eternity</em>
+        </h1>
+
+        <!-- Animated gold line separator -->
+        <div class="hero-line" aria-hidden="true">
+          <div class="hero-line-bar"></div>
+          <span class="hero-line-text">Fine Jewelry Atelier</span>
+        </div>
+
+        <p class="hero-subtitle">
+          Each piece is hand-finished in our studio with ethically sourced
+          materials — wearable art made to be passed down through generations.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#collection" class="btn-primary">
+            View Collection
+            <svg width="14" height="14" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+          <a href="#order" class="btn-ghost">How to Order</a>
+        </div>
+      </div>
+
+      <!-- Portrait image placeholder (no .shimmer — hero-img has its own shimmer) -->
+      <div class="hero-image-wrap" aria-hidden="true">
+        <div class="hero-img">
+          <div class="hero-img-badge">
+            <span>New In</span>Handcrafted Gold
+          </div>
+        </div>
+      </div>
+
+      <!-- Bouncing scroll hint -->
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+
+    </section>
+
+    <!-- ── 2. MARQUEE STRIP ─────────────────────────────────────── -->
+    <!-- BUG FIX: role="marquee" is not a valid ARIA role; removed -->
+    <div class="marquee-strip" aria-label="Highlights" aria-hidden="true">
+      <div class="marquee-inner">
+        <span class="marquee-text">FREE SHIPPING IN ALBANIA</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">MAKEDONIA</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">KOSOVË</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">HANDCRAFTED PIECES</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">LIMITED EDITION</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">ORDER VIA INSTAGRAM</span><span class="marquee-dot">✦</span>
+        <!-- duplicate set so the loop is seamless -->
+        <span class="marquee-text">FREE SHIPPING IN ALBANIA</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">MAKEDONIA</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">KOSOVË</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">HANDCRAFTED PIECES</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">LIMITED EDITION</span><span class="marquee-dot">✦</span>
+        <span class="marquee-text">ORDER VIA INSTAGRAM</span><span class="marquee-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ── 3. COLLECTION ────────────────────────────────────────── -->
+    <section id="collection" aria-labelledby="collection-heading">
+
+      <div class="collection-header reveal">
+        <p class="section-label">Handcrafted Selection</p>
+        <h2 class="section-title" id="collection-heading">The Collection</h2>
+        <div class="divider-line"></div>
+        <p class="section-subtitle" style="margin:0 auto;text-align:center;">
+          Each piece is made by hand, one at a time. Available exclusively
+          through Instagram — DM us to order.
+        </p>
+      </div>
+
+      <div class="collection-grid">
+
+        <!-- 1 -->
+        <article class="product-card reveal reveal-delay-1">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-1"
+                 role="img" aria-label="Aurore Solitaire Ring placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">
+                Order on Instagram
+                <svg width="12" height="12" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Ring · 18K Gold</span>
+            <h3 class="product-name">Aurore Solitaire Ring</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 220</p>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product-card reveal reveal-delay-2">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-2"
+                 role="img" aria-label="Lumière Pendant Necklace placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Necklace · 14K Gold</span>
+            <h3 class="product-name">Lumière Pendant Necklace</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 185</p>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product-card reveal reveal-delay-3">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-3"
+                 role="img" aria-label="Éclat Drop Earrings placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Earrings · 18K Gold</span>
+            <h3 class="product-name">Éclat Drop Earrings</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 160</p>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product-card reveal reveal-delay-4">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-4"
+                 role="img" aria-label="Velours Bangle placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Bangle · 18K Gold</span>
+            <h3 class="product-name">Velours Bangle</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 195</p>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product-card reveal reveal-delay-1">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-5"
+                 role="img" aria-label="Rosée Charm Bracelet placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Bracelet · Rose Gold</span>
+            <h3 class="product-name">Rosée Charm Bracelet</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 145</p>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product-card reveal reveal-delay-2">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-6"
+                 role="img" aria-label="Céleste Choker placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Necklace · 14K Gold</span>
+            <h3 class="product-name">Céleste Choker</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 210</p>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="product-card reveal reveal-delay-3">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-7"
+                 role="img" aria-label="Minuit Stud Earrings placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Earrings · 18K Gold</span>
+            <h3 class="product-name">Minuit Stud Earrings</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 120</p>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="product-card reveal reveal-delay-4">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-8"
+                 role="img" aria-label="Soleil Cuff placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Cuff · 18K Gold</span>
+            <h3 class="product-name">Soleil Cuff</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 240</p>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="product-card reveal reveal-delay-1">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-9"
+                 role="img" aria-label="Douceur Tennis Bracelet placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Bracelet · Diamond</span>
+            <h3 class="product-name">Douceur Tennis Bracelet</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 380</p>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="product-card reveal reveal-delay-2">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-10"
+                 role="img" aria-label="Halo Diamond Ring placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Ring · 18K Gold &amp; Diamond</span>
+            <h3 class="product-name">Halo Diamond Ring</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 450</p>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="product-card reveal reveal-delay-3">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-11"
+                 role="img" aria-label="Perle Ear Cuff placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Earring · 14K Gold</span>
+            <h3 class="product-name">Perle Ear Cuff</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 95</p>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="product-card reveal reveal-delay-4">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-12"
+                 role="img" aria-label="Lumière Chain Necklace placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Necklace · 14K Gold</span>
+            <h3 class="product-name">Lumière Chain Necklace</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 155</p>
+          </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="product-card reveal reveal-delay-1">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-13"
+                 role="img" aria-label="Rivière Layering Necklace placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Necklace · Layering</span>
+            <h3 class="product-name">Rivière Layering Necklace</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 170</p>
+          </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="product-card reveal reveal-delay-2">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-14"
+                 role="img" aria-label="Ombré Gemstone Ring placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Ring · Gemstone</span>
+            <h3 class="product-name">Ombré Gemstone Ring</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 265</p>
+          </div>
+        </article>
+
+        <!-- 15 -->
+        <article class="product-card reveal reveal-delay-3">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-15"
+                 role="img" aria-label="Pleine Lune Brooch placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Brooch · 18K Gold</span>
+            <h3 class="product-name">Pleine Lune Brooch</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 198</p>
+          </div>
+        </article>
+
+        <!-- 16 -->
+        <article class="product-card reveal reveal-delay-4">
+          <div class="product-img-wrap">
+            <div class="product-img shimmer img-16"
+                 role="img" aria-label="Aurore Wedding Band placeholder"></div>
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn" tabindex="-1">Order on Instagram →</a>
+            </div>
+          </div>
+          <div class="product-body">
+            <span class="product-category">Ring · Bridal · 18K Gold</span>
+            <h3 class="product-name">Aurore Wedding Band</h3>
+            <p class="product-price"><span class="starting">Starting from</span>€ 320</p>
+          </div>
+        </article>
+
+      </div><!-- /.collection-grid -->
+    </section>
+
+    <!-- ── 4. HOW TO ORDER ──────────────────────────────────────── -->
+    <section id="order" aria-labelledby="order-heading">
+
+      <div class="order-header reveal">
+        <p class="section-label">Simple &amp; Personal</p>
+        <h2 class="section-title" id="order-heading">How to Order</h2>
+        <div class="divider-line" style="background:rgba(201,168,76,0.45);"></div>
+        <p class="section-subtitle">
+          We keep things personal. Every piece is made to order — simply reach
+          out to us on Instagram and we'll guide you from selection to delivery.
+        </p>
+      </div>
+
+      <div class="order-grid">
+
+        <div class="order-step reveal reveal-delay-1">
+          <div class="order-step-num">01</div>
+          <div class="order-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="8" width="36" height="32" rx="3"/>
+              <line x1="14" y1="18" x2="34" y2="18"/>
+              <line x1="14" y1="24" x2="26" y2="24"/>
+              <circle cx="36" cy="34" r="6"/>
+              <line x1="39.2" y1="37.2" x2="43" y2="41"/>
+            </svg>
+          </div>
+          <h3 class="order-step-title">Browse the Collection</h3>
+          <p class="order-step-text">
+            Explore our curated pieces above. Take your time — find the one
+            that speaks to you.
+          </p>
+        </div>
+
+        <div class="order-step reveal reveal-delay-2">
+          <div class="order-step-num">02</div>
+          <div class="order-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="44" height="44" rx="12"/>
+              <circle cx="24" cy="24" r="9"/>
+              <circle cx="37" cy="11" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h3 class="order-step-title">DM Us on Instagram</h3>
+          <p class="order-step-text">
+            Send a direct message to
+            <span style="color:var(--gold-light);">@lumiere.jewelry</span>
+            with the piece you'd love. We respond within 24 hours.
+          </p>
+        </div>
+
+        <div class="order-step reveal reveal-delay-3">
+          <div class="order-step-num">03</div>
+          <div class="order-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 40 L12 16 L24 4 L36 16 L40 40 Z"/>
+              <line x1="24" y1="4"  x2="24" y2="40"/>
+              <line x1="8"  y1="40" x2="40" y2="40"/>
+            </svg>
+          </div>
+          <h3 class="order-step-title">We Ship to You</h3>
+          <p class="order-step-text">
+            Free shipping, carefully packaged in our signature box.
+            We deliver across the region.
+          </p>
+          <p class="order-flags">🇦🇱 Albania &nbsp;·&nbsp; 🇲🇰 N. Macedonia &nbsp;·&nbsp; 🇽🇰 Kosovo</p>
+        </div>
+
+      </div><!-- /.order-grid -->
+    </section>
+
+    <!-- ── 5. SHIPPING & COUNTRIES ──────────────────────────────── -->
+    <section id="shipping" aria-labelledby="shipping-heading">
+
+      <div class="shipping-header reveal">
+        <p class="section-label">We Deliver To</p>
+        <h2 class="section-title" id="shipping-heading">Free Shipping</h2>
+        <div class="divider-line"></div>
+        <p class="section-subtitle" style="margin:0 auto;text-align:center;color:var(--charcoal);opacity:0.65;">
+          Every order is carefully packaged in our signature gift box, tied
+          with a satin ribbon, and shipped with love.
+        </p>
+      </div>
+
+      <div class="shipping-grid">
+
+        <div class="shipping-card reveal reveal-delay-1">
+          <div class="shipping-flag" aria-hidden="true">🇦🇱</div>
+          <h3 class="shipping-country">Albania</h3>
+          <p class="shipping-note">3–5 business days<br />All major cities covered</p>
+          <span class="shipping-free">Free Shipping</span>
+        </div>
+
+        <div class="shipping-card reveal reveal-delay-2">
+          <div class="shipping-flag" aria-hidden="true">🇲🇰</div>
+          <h3 class="shipping-country">North Macedonia</h3>
+          <p class="shipping-note">4–6 business days<br />Door-to-door delivery</p>
+          <span class="shipping-free">Free Shipping</span>
+        </div>
+
+        <div class="shipping-card reveal reveal-delay-3">
+          <div class="shipping-flag" aria-hidden="true">🇽🇰</div>
+          <h3 class="shipping-country">Kosovo</h3>
+          <p class="shipping-note">3–5 business days<br />Tracked &amp; insured</p>
+          <span class="shipping-free">Free Shipping</span>
+        </div>
+
+      </div><!-- /.shipping-grid -->
+    </section>
+
+    <!-- ── 6. INSTAGRAM CTA ──────────────────────────────────────── -->
+    <section id="instagram" aria-labelledby="insta-heading">
+      <div class="reveal">
+
+        <div class="insta-icon-wrap" aria-hidden="true">
+          <svg class="insta-icon" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4.5"/>
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+
+        <h2 class="insta-title" id="insta-heading">Shop the Look</h2>
+        <p class="insta-text">
+          All orders are placed through Instagram. Follow us for new arrivals,
+          behind-the-scenes craftsmanship and styling inspiration.
+        </p>
+
+        <div class="insta-btn-wrap">
+          <span class="sparkle-ring" aria-hidden="true"></span>
+          <span class="sparkle-ring" aria-hidden="true"></span>
+          <a href="#" class="insta-btn" aria-label="Follow LUMIÈRE on Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+            </svg>
+            Follow on Instagram
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── 7. ABOUT ──────────────────────────────────────────────── -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="about-grid">
+
+        <div class="about-text reveal">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title" id="about-heading">
+            Born from<br /><em>Passion</em>
+          </h2>
+          <div style="width:48px;height:1px;background:var(--gold);margin:20px 0;"></div>
+          <div class="about-body">
+            <p>
+              LUMIÈRE began as a small atelier tucked between the old streets
+              of Tirana, where a love of fine metal and precious stone was
+              passed from generation to generation. Every clasp, every setting,
+              every curve is decided by hand — never by machine.
+            </p>
+            <p>
+              We believe jewelry should feel like a second skin. Timeless,
+              personal, and full of meaning. From our studio to your hands,
+              each piece carries the quiet pride of true craftsmanship.
+            </p>
+          </div>
+          <div class="about-signature">— LUMIÈRE Atelier</div>
+        </div>
+
+        <!-- Gold vertical divider -->
+        <div class="about-divider" aria-hidden="true"></div>
+
+        <!-- Decorative large letter -->
+        <div class="about-art reveal reveal-delay-2" aria-hidden="true">
+          <div class="about-art-inner">
+            <div class="about-letter">L</div>
+            <span class="about-art-tag">Est. MMXXIII · Tirana</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer aria-label="Site footer">
+
+    <div class="footer-logo" aria-label="LUMIÈRE">LUMIÈRE</div>
+
+    <div class="footer-grid">
+
+      <!-- Navigation -->
+      <div>
+        <p class="footer-col-title">Navigation</p>
+        <ul class="footer-links" role="list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#order">How to Order</a></li>
+          <li><a href="#shipping">Shipping</a></li>
+        </ul>
+      </div>
+
+      <!-- Countries -->
+      <div>
+        <p class="footer-col-title">We Ship To</p>
+        <ul class="footer-countries" role="list">
+          <li class="footer-country">🇦🇱 Albania</li>
+          <li class="footer-country">🇲🇰 North Macedonia</li>
+          <li class="footer-country">🇽🇰 Kosovo</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <p class="footer-col-title">Contact</p>
+        <div class="footer-contact">
+          <a href="#" class="footer-insta-link" aria-label="Instagram @lumiere.jewelry">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+            </svg>
+            @lumiere.jewelry
+          </a>
+          <p class="footer-note">
+            Orders placed exclusively<br />via Instagram Direct Message.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /.footer-grid -->
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        © 2025 LUMIÈRE. All rights reserved.
+        Handcrafted with <span class="footer-gold-heart">♥</span> in Albania.
+      </p>
+      <p class="footer-privacy">
+        Prices shown are indicative starting prices and may vary. This website
+        does not collect personal data. All transactions are handled privately
+        via Instagram Direct Message.
+      </p>
+    </div>
+
+  </footer>
+
+  <!-- Script — defer loads it after HTML parse, external file is valid for defer -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
